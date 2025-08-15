@@ -1,7 +1,7 @@
 #include <iostream>
 #include <unistd.h>
 #include <sys/wait.h>
-#include <stdlib.h>  // para exit()
+#include <stdlib.h> 
 
 int main() {
     int pid, i;
@@ -14,9 +14,10 @@ int main() {
             exit(0); 
         }
         else { 
-            wait(NULL);   // 🔹 espera que el hijo termine
+            wait(NULL);   
             printf("parent %d\n", i); 
         }
     }
     exit(0);
 }
+
